@@ -1,0 +1,13 @@
+# jasperflores93 local ignores (74f6e3)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.ruff_cache/
+.mypy_cache/
+.coverage
